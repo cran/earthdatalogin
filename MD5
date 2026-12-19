@@ -1,12 +1,12 @@
-5f49ec2dc473eb0ae3681ccd6448ce79 *DESCRIPTION
+26078d6f31e4829a9dc62f58a8fbbf98 *DESCRIPTION
 ab2652ab53a018779b9fe10d653ba907 *LICENSE
 59059ee1f43911a61c7a4c1261e497b0 *NAMESPACE
-92cc8e0f0e7d32cc6531059da5a8a758 *NEWS.md
+59dde70db1c2807d494e2fad1ba00c2c *NEWS.md
 358d87fb6d9ce5d2c00b24ef4374e1fb *R/default_auth.R
 d25284619cc4198691ec01006d29c823 *R/edl_download.R
 292fdb7690ac4b608e7527798618abb4 *R/edl_netrc.R
 2b4c8cc63d3ebb8636bfed6575a48b94 *R/edl_s3_token.R
-bbdfccc4f498ff1261862611fdd7055c *R/edl_search.R
+4e50089dac75e05c9306a10cb19d8304 *R/edl_search.R
 c8d8ab273d5cac0c70d931d63ecf081a *R/edl_set_token.R
 50ea31b4ba66ed7ee1423aa4bda6bc68 *R/gdal-cloud-config.R
 21f62b179cbeca9bcee5d8aa9a6bf2a2 *R/gdalcubes_config.R
@@ -14,7 +14,7 @@ c8d8ab273d5cac0c70d931d63ecf081a *R/edl_set_token.R
 e25da53cd6898d0dcc15d9b1acf49e52 *R/stac-collections_fetch.R
 ad08fb772471b4ec95d07d9a3c6fcbe6 *README.md
 35eb6b429202254e4d33c6fe7e2e9cb7 *build/vignette.rds
-6df63163a76dce86ea7db704145230d0 *inst/WORDLIST
+d35e50e49ea5c95f38ea5f29e5b3d2ce *inst/WORDLIST
 d63ed255e57eca88a04e9f50e1895194 *inst/doc/data-formats.Rmd
 044426463b536e6a3c442cdfc0c0802b *inst/doc/data-formats.html
 0b1b599736d1357212d122c7fcf72b6e *inst/doc/gdalcubes-stac-cog.Rmd
@@ -43,7 +43,7 @@ f1df6bed7bcb4b4678319e8b9df08173 *man/edl_netrc.Rd
 e607c2a974b8b116b1edbc62eaa204a1 *man/edl_netrc_check.Rd
 3f9c425df08aadce7bba1c89ace1799a *man/edl_revoke_token.Rd
 59a227340a6e3cb3860adcd9c8b9a21b *man/edl_s3_token.Rd
-19c3c1a21682cd87b2fd5245fa4a62f3 *man/edl_search.Rd
+e0c558837dd05fa6660e70cf97bbac42 *man/edl_search.Rd
 121fb82f70751ad363844d29ab6aab35 *man/edl_set_token.Rd
 7838fefed58f06490b3012ffc6db4fde *man/edl_stac_urls.Rd
 d74af133ba185b0ca5f9fd74a3768e6d *man/edl_unset_netrc.Rd
@@ -64,7 +64,7 @@ b35d8130371d80d1360d88154a9ebfd4 *tests/testthat/test-edl_download.R
 ff11e837167eb0bbe9674a48b59131e6 *tests/testthat/test-edl_netrc.R
 7097aca4575dee681106c9df0554d960 *tests/testthat/test-edl_netrc_check.R
 04db63c9e9392766cbb30743c91b2a12 *tests/testthat/test-edl_s3.R
-1c8b5128513a20117bb04fe060378805 *tests/testthat/test-edl_search.R
+bef3efff51098106c8a246c13839577b *tests/testthat/test-edl_search.R
 39777bbbead4e9aef95bb5d06933f363 *tests/testthat/test-edl_set_token.R
 817f542d2495cf774c2b9e942edfaccb *tests/testthat/test-httr_download.R
 8aacd4b2ad18cd310cb53021b18b5ec0 *tests/testthat/test-list-nasa-stacs.R

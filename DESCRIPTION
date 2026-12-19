@@ -1,6 +1,6 @@
 Package: earthdatalogin
 Title: NASA 'EarthData' Access Utilities
-Version: 0.0.6
+Version: 0.0.7
 Authors@R: 
   c(person(given = "Carl", family = "Boettiger", , "cboettig@gmail.com", c("aut", "cre", "cph"),
          comment = c(ORCID = "0000-0002-1642-628X")),
@@ -11,6 +11,8 @@ Authors@R:
          comment = c(ORCID = "0000-0002-5306-9963")),
     person("Andy", "Teucher", role = "ctb",
          comment = c(ORCID = "0000-0002-7840-692X")),
+    person("Rupesh", "Shrestha", role = "ctb",
+         comment = c(ORCID = "0000-0002-3140-6623")),
     person("Openscapes", role = "fnd")
          )
 Description: Providing easy, portable access to NASA 'EarthData' products
@@ -42,14 +44,15 @@ Config/testthat/edition: 3
 Language: en-US
 Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2026-11-17 23:52:38 UTC; jovyan
+Packaged: 2026-12-18 22:28:13 UTC; jovyan
 Author: Carl Boettiger [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0002-1642-628X>),
   Luis López [aut] (ORCID: <https://orcid.org/0000-0003-4896-3263>),
   Yuvi Panda [aut],
   Bri Lind [aut] (ORCID: <https://orcid.org/0000-0002-5306-9963>),
   Andy Teucher [ctb] (ORCID: <https://orcid.org/0000-0002-7840-692X>),
+  Rupesh Shrestha [ctb] (ORCID: <https://orcid.org/0000-0002-3140-6623>),
   Openscapes [fnd]
 Maintainer: Carl Boettiger <cboettig@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-11-18 03:40:02 UTC
+Date/Publication: 2026-12-19 01:40:02 UTC
